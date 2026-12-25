@@ -3,6 +3,7 @@ Hello Everyone
 
 [Milko aboma]  (https://github.com/Mil-ko)     
  [Mukund soni] (https://github.com/muku7848/first-contributions.git)
+- [Aman Adwait](https://github.com/amanadwait234)
 - [Akhand Pratap Yadav](https://github.com/akhandpratapyadav320-dotcom)
 - [Atul Singh](https://github.com/BladeJustice) let me cook
 - [Mit Beladiya](https://github.com/MitBeladiya001)
